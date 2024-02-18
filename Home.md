@@ -1,0 +1,11 @@
+# LiteMath Wiki
+## Welcome to the LiteMath Wiki!
+### Here you'll be able to learn al there is to know about LiteMath.
+
+## Chapters:
+### 1. Installation
+> Learn to install LiteMath and get it up and running in no time.
+### 2. Getting to know the User Interface
+> Learn to use LiteMath properly.
+### 3. FAQ
+> Not-so frequent questions which people might want to have a look at.
