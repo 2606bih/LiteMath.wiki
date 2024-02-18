@@ -12,3 +12,7 @@ Go to the newest release > Click the name of the release (eg. Version 0.1) and u
 Click the highlighted installer (.exe file extension) and wait for the download to complete.
 ![image](https://github.com/2606bih/LiteMath/assets/142507461/d45d2a33-bf40-488f-b921-ac4981fb3868)
 > NOTE: If your browser flags it as a "Suspicious file" then click "Keep Download" << This usually happens cause of it being a random .exe file
+
+<p align = "right">
+[Next Page >](https://github.com/2606bih/LiteMath/wiki/2-%E2%80%90-Running-the-Installer)
+</p>
