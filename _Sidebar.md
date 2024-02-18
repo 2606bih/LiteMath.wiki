@@ -1,0 +1,3 @@
+- [Home 🏠](https://github.com/2606bih/LiteMath/wiki)
+	- [Chapter 1 - Installation ⬇](https://github.com/2606bih/LiteMath/wiki/Chapter-1-%E2%80%90-Installation)
+		- [Chapter 2 - FAQ ❓](https://github.com/2606bih/LiteMath/wiki/Chapter-2-%E2%80%90-FAQ)
