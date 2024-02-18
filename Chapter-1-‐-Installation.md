@@ -1,5 +1,5 @@
 # 1. Installation
-## The installation process for LiteMath is pretty simple and straightforward.
+> The installation process for LiteMath is pretty simple and straightforward.
 
 ### Part 1 - Downloading the installer
 > In this part of the Installation chapter you will go through downloading the latest release of LiteMath.
