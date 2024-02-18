@@ -23,6 +23,7 @@ It is recommended to leave the default installation path.
 
 Once this window pops up, you choose whether or not you want LiteMath to have a Desktop Shortcut and a Start Menu entry.
 For this step we'll leave both boxes checked.
+
 ![image](https://github.com/2606bih/LiteMath/assets/142507461/73a90e31-0f73-4c98-b40a-58b659fc5ed0)
 
 
