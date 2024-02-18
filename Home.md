@@ -1,6 +1,6 @@
 # LiteMath Wiki
 ## Welcome to the LiteMath Wiki!
-### Here you'll be able to learn al there is to know about LiteMath.
+### Here you'll be able to learn all there is to know about LiteMath.
 
 ## Chapters:
 ### 1. Installation
