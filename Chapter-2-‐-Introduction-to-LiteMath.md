@@ -7,4 +7,4 @@
 ### Part 2 - Functions
 > Learn how to use the functions.
 ### Part 3 - Decimal Numbers
-> Using decimal numbers in LitemMath.
+> Using decimal numbers in LiteMath.
