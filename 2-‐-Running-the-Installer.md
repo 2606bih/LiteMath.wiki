@@ -21,8 +21,17 @@ It is recommended to leave the default installation path.
 ![image](https://github.com/2606bih/LiteMath/assets/142507461/9e0be54e-9171-4022-a2b7-79747e9f5a24)
 
 
-
-![image](https://github.com/2606bih/LiteMath/assets/142507461/73a90e31-0f73-4c98-b40a-58b659fc5ed0)
-
 Once this window pops up, you choose whether or not you want LiteMath to have a Desktop Shortcut and a Start Menu entry.
 For this step we'll leave both boxes checked.
+![image](https://github.com/2606bih/LiteMath/assets/142507461/73a90e31-0f73-4c98-b40a-58b659fc5ed0)
+
+
+Click "Next" to finish the installation.
+> NOTE: If you decided that you want a Start Menu entry, then you'll have to click "Next" twice.
+
+
+After that is done you can click "Finish".
+
+![image](https://github.com/2606bih/LiteMath/assets/142507461/0ff9c1c0-0c88-43f3-9017-4f9ce54b7076)
+
+### Congratulations! You have successfully installed LiteMath onto your computer. That wasn't so hard now, was it?
